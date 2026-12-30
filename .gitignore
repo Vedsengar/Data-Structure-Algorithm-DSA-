@@ -1,0 +1,6 @@
+
+# Ignore compiled output folders
+output/
+
+# Ignore macOS debug files
+*.dSYM/
