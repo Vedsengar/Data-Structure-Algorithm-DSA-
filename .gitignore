@@ -1,6 +1,6 @@
+cat >> .gitignore <<'EOF'
 
-# Ignore compiled output folders
-output/
-
-# Ignore macOS debug files
+# Ignore generated build files
+/Beginner level /output/
 *.dSYM/
+EOF
