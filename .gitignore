@@ -1,6 +1,0 @@
-cat >> .gitignore <<'EOF'
-
-# Ignore generated build files
-/Beginner level /output/
-*.dSYM/
-EOF
